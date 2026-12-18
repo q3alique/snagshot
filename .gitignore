@@ -1,0 +1,9 @@
+/target
+**/*.rs.bk
+*.pdb
+*.log
+run_out.txt
+run_err.txt
+PAT.txt
+.DS_Store
+Thumbs.db
